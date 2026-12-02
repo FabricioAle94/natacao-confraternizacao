@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confraternização Natação Manhã 🏊‍♂️ — Lista Colaborativa</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .hero-pattern {
+      background-color: #0F172A;
+      background-image: radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.96) translateY(6px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop {
+      animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="antialiased pb-28">
+
+  <!-- CABEÇALHO ESCURO DE ALTO CONTRASTE -->
+  <header class="hero-pattern text-white shadow-lg border-b border-slate-800">
+    <div class="max-w-3xl mx-auto px-4 pt-6 pb-9 sm:px-6">
+      <!-- Linha Superior: Turmas + Indicador Automático -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="inline-flex items-center gap-1.5 bg-sky-500/20 border border-sky-400/40 text-sky-200 text-xs font-bold px-3 py-1 rounded-full tracking-wide">
+          <span>🌊</span> TURMAS DA MANHÃ • TER/QUI &amp; QUA/SEX
+        </span>
+
+        <div id="sync-badge" class="inline-flex items-center gap-1.5 bg-slate-800/90 border border-slate-700 text-slate-200 text-xs font-semibold px-3 py-1 rounded-full">
+          <span id="sync-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="sync-text">Atualização automática (60s)</span>
+        </div>
+      </div>
+
+      <!-- Título Principal -->
+      <h1 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
+        Confraternização Natação Manhã 🏊‍♂️
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base mt-1.5 font-medium">
+        Todas as turmas juntas para fechar o ano com chave de ouro!
+      </p>
+
+      <!-- Cards de Data e Horário -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
+        <div class="bg-slate-800/90 border border-slate-700 rounded-2xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/20 border border-sky-400/30 text-sky-300 flex items-center justify-center text-xl shrink-0">
+            📅
+          </div>
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-sky-300 font-bold">Data Oficial</p>
+            <p class="text-sm font-extrabold text-white">Sexta-feira, 11/12/2026</p>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/90 border border-slate-700 rounded-2xl p-3.5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 flex items-center justify-center text-xl shrink-0">
+            ⏰
+          </div>
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-emerald-300 font-bold">Horário</p>
+            <p class="text-sm font-extrabold text-white">Chegada 08h30 • Início 09h00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aviso da Foto Oficial -->
+      <div class="mt-3 bg-amber-500/15 border border-amber-400/40 rounded-2xl px-4 py-2.5 flex items-center gap-2.5 text-amber-200 text-xs sm:text-sm font-medium">
+        <span class="text-lg shrink-0">📸</span>
+        <span><strong class="text-amber-100">Aviso do Professor:</strong> Sem aula no dia — venham no estilo para a foto oficial da turma!</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 -mt-5 space-y-5">
+
+    <!-- GUIA RÁPIDO DIDÁTICO -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-300 p-4 sm:p-5">
+      <div class="flex items-start gap-3">
+        <div class="w-8 h-8 rounded-xl bg-sky-100 border border-sky-200 text-sky-700 flex items-center justify-center font-bold text-base shrink-0 mt-0.5">
+          💡
+        </div>
+        <div class="w-full">
+          <h2 class="font-display font-extrabold text-slate-900 text-sm sm:text-base">Como participar em 3 passos simples:</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-2.5 text-xs text-slate-700">
+            <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+              <span class="font-extrabold text-sky-700 block mb-0.5">1. Escolha ou some ajuda</span>
+              Qualquer item aceita <strong>mais de uma pessoa</strong>. Clique em <em>"+ Eu vou levar"</em> ou <em>"+ Também vou levar"</em>.
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+              <span class="font-extrabold text-sky-700 block mb-0.5">2. Coloque seu nome</span>
+              Informe seu nome e a quantidade (ex: 1 pacote, 2 litros, 1 travessa).
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+              <span class="font-extrabold text-orange-700 block mb-0.5">3. Quer sugerir algo novo?</span>
+              Use o botão <strong>"+ Sugerir / Adicionar Novo Item"</strong> para criar qualquer comida ou bebida extra!
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAINEL DE PROGRESSO, FILTROS E BOTÃO DE NOVO ITEM -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-300 p-4 sm:p-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-sky-700">Andamento da Lista</span>
+          <h3 id="progress-headline" class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+            0 de 0 itens já têm responsáveis
+          </h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="bg-emerald-50 border border-emerald-300 rounded-xl px-3.5 py-1.5 text-center">
+            <span id="stat-participants" class="block font-display font-extrabold text-base text-emerald-800 leading-none">0</span>
+            <span class="text-[10px] font-bold uppercase text-emerald-700">Contribuições</span>
+          </div>
+          <div class="bg-amber-50 border border-amber-300 rounded-xl px-3.5 py-1.5 text-center">
+            <span id="stat-missing" class="block font-display font-extrabold text-base text-amber-800 leading-none">0</span>
+            <span class="text-[10px] font-bold uppercase text-amber-700">Em aberto</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra de Progresso -->
+      <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+        <div id="progress-bar" class="h-full bg-emerald-600 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+
+      <!-- Abas de Filtro e Botão Novo Item -->
+      <div class="mt-4 pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="inline-flex bg-slate-200/80 p-1 rounded-xl w-full sm:w-auto" role="tablist">
+          <button onclick="setFilter('all')" id="filter-all" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-lg text-xs font-extrabold transition bg-slate-900 text-white shadow-xs cursor-pointer">
+            Todos (<span id="count-all">0</span>)
+          </button>
+          <button onclick="setFilter('missing')" id="filter-missing" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-950 transition cursor-pointer">
+            Faltam levar (<span id="count-missing">0</span>)
+          </button>
+          <button onclick="setFilter('filled')" id="filter-filled" class="filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-950 transition cursor-pointer">
+            Garantidos (<span id="count-filled">0</span>)
+          </button>
+        </div>
+
+        <button onclick="openNewItemModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 active:scale-[0.99] text-white font-display font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+          <span class="text-base leading-none">+</span>
+          <span>Sugerir / Adicionar Novo Item</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- LISTA POR CATEGORIAS -->
+    <div id="categories-container" class="space-y-6">
+      <!-- Renderizado dinamicamente via JavaScript -->
+    </div>
+
+    <!-- RESUMO CONSOLIDADO DA MESA (EM TEMPO REAL NO FINAL DA PÁGINA) -->
+    <section id="consolidated-summary" class="bg-white rounded-2xl shadow-sm border-2 border-slate-300 overflow-hidden">
+      <div class="bg-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Visão Geral Atualizada</span>
+          <h2 class="font-display text-lg sm:text-xl font-extrabold text-white">📋 Resumo Consolidado da Mesa</h2>
+        </div>
+        <button onclick="copyWhatsAppList()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold px-3.5 py-2 rounded-xl transition cursor-pointer">
+          📋 Copiar Resumo Pronto para o WhatsApp
+        </button>
+      </div>
+
+      <div class="p-5 space-y-6">
+        <!-- Bloco 1: Itens já garantidos -->
+        <div>
+          <h3 class="font-display font-extrabold text-sm uppercase tracking-wide text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-lg inline-block mb-3">
+            ✅ 1. Itens já garantidos e responsáveis
+          </h3>
+          <div id="summary-guaranteed-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <!-- Preenchido via JS -->
+          </div>
+        </div>
+
+        <!-- Bloco 2: Quadro de participantes confirmados -->
+        <div class="pt-4 border-t border-slate-200">
+          <h3 class="font-display font-extrabold text-sm uppercase tracking-wide text-sky-800 bg-sky-50 border border-sky-200 px-3 py-1.5 rounded-lg inline-block mb-3">
+            👥 2. Quadro de Participantes Confirmados
+          </h3>
+          <div id="summary-people-list" class="flex flex-wrap gap-2">
+            <!-- Preenchido via JS -->
+          </div>
+        </div>
+
+        <!-- Bloco 3: O que ainda está em aberto -->
+        <div class="pt-4 border-t border-slate-200">
+          <h3 class="font-display font-extrabold text-sm uppercase tracking-wide text-amber-800 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-lg inline-block mb-3">
+            ⏳ 3. O que ainda está em aberto
+          </h3>
+          <div id="summary-missing-list" class="flex flex-wrap gap-2">
+            <!-- Preenchido via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RODAPÉ COM STATUS DE SINCRONIZAÇÃO AUTOMÁTICA E RESET -->
+    <div class="text-center pt-2 pb-6 space-y-1.5">
+      <p id="last-sync-footer" class="text-[11px] font-medium text-slate-500">
+        Sincronização automática ativa a cada 1 minuto
+      </p>
+      <button onclick="openResetConfirm()" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline transition cursor-pointer">
+        Restaurar lista inicial atualizada do grupo
+      </button>
+    </div>
+  </main>
+
+  <!-- BARRA FLUTUANTE INFERIOR -->
+  <div class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-slate-300 px-4 py-3 z-30 shadow-[0_-4px_20px_rgba(15,23,42,0.08)]">
+    <div class="max-w-3xl mx-auto flex items-center gap-2.5">
+      <button onclick="copyWhatsAppList()" id="btn-copy-whatsapp" class="flex-1 bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-display font-extrabold text-sm sm:text-base py-3 px-4 rounded-xl shadow-sm flex items-center justify-center gap-2 transition cursor-pointer">
+        <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span id="copy-btn-label">Copiar Lista Atualizada para WhatsApp</span>
+      </button>
+
+      <button onclick="openPreviewModal()" title="Visualizar texto antes de copiar" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm py-3 px-3.5 rounded-xl transition shrink-0 cursor-pointer">
+        👁️ Ver Texto
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL: PARTICIPAR DE UM ITEM (COLABORAÇÃO MÚLTIPLA) -->
+  <div id="contribute-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-300 animate-pop">
+      <div class="flex items-start justify-between gap-2 mb-3">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-sky-700">Confirmar Participação</span>
+          <h3 id="contrib-modal-title" class="font-display text-xl font-extrabold text-slate-900 leading-snug">Item</h3>
+          <p id="contrib-modal-goal" class="text-xs font-semibold text-amber-800 mt-0.5 hidden"></p>
+        </div>
+        <button onclick="closeContributeModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Quem já está levando este item -->
+      <div id="contrib-modal-existing" class="mb-4 bg-slate-50 border border-slate-200 rounded-2xl p-3 hidden">
+        <p class="text-[11px] font-extrabold uppercase tracking-wide text-slate-600 mb-1.5">👥 Já confirmados neste item (você vai somar!):</p>
+        <div id="contrib-modal-existing-tags" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <form onsubmit="handleConfirmContribution(event)" class="space-y-4">
+        <input type="hidden" id="contrib-item-id" />
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-700 mb-1.5">Seu Nome *</label>
+          <input type="text" id="contrib-person" required placeholder="Digite seu nome (ex: Fabrício)" class="w-full rounded-xl border-2 border-slate-300 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:outline-none focus:border-sky-600" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-700 mb-1.5">Quantidade / Detalhe (Opcional)</label>
+          <input type="text" id="contrib-qty" placeholder="Ex: 1 pacote, 2 garrafas, 1 travessa..." class="w-full rounded-xl border-2 border-slate-300 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:outline-none focus:border-sky-600" />
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-2">
+          <button type="button" onclick="closeContributeModal()" class="flex-1 py-3 px-4 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm hover:bg-slate-100 transition cursor-pointer">
+            Cancelar
+          </button>
+          <button type="submit" class="flex-1 py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-display font-extrabold text-sm shadow-sm transition cursor-pointer">
+            Salvar Meu Nome
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: SUGERIR / ADICIONAR NOVO ITEM -->
+  <div id="new-item-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-300 animate-pop">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-orange-700">Nova Ideia para a Festa</span>
+          <h3 class="font-display text-xl font-extrabold text-slate-900">Sugerir / Adicionar Item</h3>
+        </div>
+        <button onclick="closeNewItemModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <form onsubmit="handleCreateNewItem(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-700 mb-1.5">Categoria *</label>
+          <select id="new-item-category" required class="w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold text-slate-900 focus:outline-none focus:border-sky-600">
+            <option value="paes_salgados">🥖 Pães, Salgados e Regionais</option>
+            <option value="doces_frutas">🍰 Doces e Frutas</option>
+            <option value="bebidas">☕ Bebidas</option>
+            <option value="outros_descartaveis">🍽️ Descartáveis e Apoio</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-700 mb-1.5">Nome do Item ou Prato *</label>
+          <input type="text" id="new-item-name" required placeholder="Ex: Torta salgada, Pasteizinhos, Gelo, Pratos..." class="w-full rounded-xl border-2 border-slate-300 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:outline-none focus:border-sky-600" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wide text-slate-700 mb-1.5">Meta Sugerida (Opcional)</label>
+          <input type="text" id="new-item-goal" placeholder="Ex: Meta: 2 pacotes ou 1 travessa" class="w-full rounded-xl border-2 border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-sky-600" />
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-3.5 space-y-3">
+          <p class="text-xs font-extrabold text-sky-900">🙋‍♂️ Você já vai levar esse item? (Deixe em branco para deixar aberto à turma)</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-700 mb-1">Seu Nome</label>
+              <input type="text" id="new-item-person" placeholder="Ex: Carlos" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:border-sky-600" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-700 mb-1">Quantidade</label>
+              <input type="text" id="new-item-qty" placeholder="Ex: 1 unidade" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:outline-none focus:border-sky-600" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-2">
+          <button type="button" onclick="closeNewItemModal()" class="flex-1 py-3 px-4 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm hover:bg-slate-100 transition cursor-pointer">
+            Cancelar
+          </button>
+          <button type="submit" class="flex-1 py-3 px-4 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-display font-extrabold text-sm shadow-sm transition cursor-pointer">
+            Adicionar à Lista
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: PRÉ-VISUALIZAÇÃO DO TEXTO WHATSAPP -->
+  <div id="preview-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-300 animate-pop">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-display text-lg font-extrabold text-slate-900">Texto Formatado para WhatsApp</h3>
+        <button onclick="closePreviewModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold cursor-pointer">
+          ✕
+        </button>
+      </div>
+      <textarea id="whatsapp-preview-text" readonly rows="13" class="w-full rounded-2xl bg-slate-50 border-2 border-slate-300 p-3.5 text-xs font-mono text-slate-900 focus:outline-none"></textarea>
+      <div class="flex items-center gap-2.5 mt-4">
+        <button onclick="closePreviewModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm cursor-pointer">
+          Fechar
+        </button>
+        <button onclick="copyWhatsAppList(); closePreviewModal();" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-extrabold text-sm cursor-pointer">
+          Copiar Agora
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRMAÇÃO DE RESTAURAÇÃO -->
+  <div id="reset-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-300 animate-pop text-center">
+      <div class="w-12 h-12 rounded-2xl bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center text-2xl mx-auto mb-3">
+        🔄
+      </div>
+      <h3 class="font-display text-lg font-extrabold text-slate-900">Restaurar lista atualizada?</h3>
+      <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+        Isso restaura todos os itens e participantes confirmados do último print (Janaina, Wesley, Samária, Amária, Paula, Maria e Eivis, Keliane, Gildean, Graça, etc.).
+      </p>
+      <div class="flex items-center gap-2.5 mt-5">
+        <button onclick="closeResetConfirm()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm cursor-pointer">
+          Cancelar
+        </button>
+        <button onclick="resetToDefaultData()" class="flex-1 py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm cursor-pointer">
+          Sim, restaurar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICAÇÃO -->
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-2">
+    <div class="bg-slate-900 border border-slate-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2">
+      <span id="toast-icon">✅</span>
+      <span id="toast-msg">Ação concluída!</span>
+    </div>
+  </div>
+
+  <!-- SCRIPT PRINCIPAL COM SINCRONIZAÇÃO AUTOMÁTICA (FIREBASE + POLLING 60s + LOCALSTORAGE) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // =========================================================================
+    // COLE AQUI AS CREDENCIAIS DO SEU PROJETO FIREBASE PARA SINCRONIZAÇÃO ONLINE
+    // =========================================================================
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyCMY37u5fNoM5_cVKa28lSV2Y_DOY5oTXU",
+      authDomain: "natacao-confraternizacao.firebaseapp.com",
+      projectId: "natacao-confraternizacao",
+      storageBucket: "natacao-confraternizacao.firebasestorage.app",
+      messagingSenderId: "880576402945",
+      appId: "1:880576402945:web:8f82a5351c2e9d59d4d200"
+    };
+
+    // =========================================================================
+    // 1. CATEGORIAS E DADOS COMPLETOS DA TURMA (PRINT 10:42 + PROF. ALEXANDRE)
+    // =========================================================================
+    const CATEGORIES = [
+      { id: 'paes_salgados', title: 'Pães, Salgados e Regionais', icon: '🥖', badgeColor: 'bg-amber-100 text-amber-900 border border-amber-300' },
+      { id: 'doces_frutas', title: 'Doces e Frutas', icon: '🍰', badgeColor: 'bg-pink-100 text-pink-900 border border-pink-300' },
+      { id: 'bebidas', title: 'Bebidas', icon: '☕', badgeColor: 'bg-sky-100 text-sky-900 border border-sky-300' },
+      { id: 'outros_descartaveis', title: 'Descartáveis e Apoio', icon: '🍽️', badgeColor: 'bg-teal-100 text-teal-900 border border-teal-300' }
+    ];
+
+    const INITIAL_ITEMS = [
+      // 1. Pães, Salgados e Regionais
+      {
+        id: 'item-pao-queijo',
+        category: 'paes_salgados',
+        name: 'Pão de queijo',
+        goal: '',
+        contributions: [
+          { id: 'c-janaina', person: 'Janaina', qty: '' }
+        ]
+      },
+      {
+        id: 'item-pao-carioquinha',
+        category: 'paes_salgados',
+        name: 'Pão carioquinha',
+        goal: '',
+        contributions: [
+          { id: 'c-kylder', person: 'Kylder', qty: '' }
+        ]
+      },
+      {
+        id: 'item-pao-sovadinho',
+        category: 'paes_salgados',
+        name: 'Pão sovadinho',
+        goal: '',
+        contributions: [
+          { id: 'c-wesley', person: 'Wesley', qty: '15' }
+        ]
+      },
+      {
+        id: 'item-pao-coco',
+        category: 'paes_salgados',
+        name: 'Pão de coco',
+        goal: '',
+        contributions: [
+          { id: 'c-nicolas', person: 'Nicolas', qty: '1' },
+          { id: 'c-eliete', person: 'Eliete', qty: '1' }
+        ]
+      },
+      {
+        id: 'item-tapiocas',
+        category: 'paes_salgados',
+        name: 'Tapiocas',
+        goal: '',
+        contributions: [
+          { id: 'c-maria-eivis', person: 'Maria e Eivis', qty: '20 tapiocas' }
+        ]
+      },
+      {
+        id: 'item-cachorro-quente',
+        category: 'paes_salgados',
+        name: 'Salsicha preparada para cachorro-quente',
+        goal: '',
+        contributions: [
+          { id: 'c-paula', person: 'Paula', qty: '' }
+        ]
+      },
+      {
+        id: 'item-cuscuz-cearense',
+        category: 'paes_salgados',
+        name: 'Cuscuz do Cearense',
+        goal: 'Sugestão do Prof. Alexandre',
+        contributions: []
+      },
+      {
+        id: 'item-salgadinhos',
+        category: 'paes_salgados',
+        name: 'Salgadinhos',
+        goal: '',
+        contributions: []
+      },
+
+      // 2. Doces e Frutas
+      {
+        id: 'item-bolos',
+        category: 'doces_frutas',
+        name: 'Bolos',
+        goal: '',
+        contributions: [
+          { id: 'c-geovana', person: 'Geovana', qty: '1' },
+          { id: 'c-ana', person: 'Ana', qty: '1' }
+        ]
+      },
+      {
+        id: 'item-brigadeiros',
+        category: 'doces_frutas',
+        name: 'Brigadeiros de coco e de chocolate',
+        goal: '',
+        contributions: [
+          { id: 'c-dag', person: 'Dag', qty: '' },
+          { id: 'c-allan', person: 'Allan', qty: '' }
+        ]
+      },
+      {
+        id: 'item-frutas',
+        category: 'doces_frutas',
+        name: 'Frutas (bananas, uvas, tangerinas, maçã, laranja, melão...)',
+        goal: '',
+        contributions: [
+          { id: 'c-graca', person: 'Graça', qty: 'Bananas' },
+          { id: 'c-samaria', person: 'Samária', qty: 'Uvas' },
+          { id: 'c-amaria', person: 'Amária', qty: 'Laranja' }
+        ]
+      },
+
+      // 3. Bebidas
+      {
+        id: 'item-leite',
+        category: 'bebidas',
+        name: 'Leite',
+        goal: '',
+        contributions: [
+          { id: 'c-berg', person: 'Berg', qty: '' }
+        ]
+      },
+      {
+        id: 'item-cafe',
+        category: 'bebidas',
+        name: 'Café',
+        goal: '',
+        contributions: [
+          { id: 'c-jeovan', person: 'Jeovan', qty: '1 garrafa' }
+        ]
+      },
+      {
+        id: 'item-sucos',
+        category: 'bebidas',
+        name: 'Sucos',
+        goal: '',
+        contributions: [
+          { id: 'c-zulay', person: 'Zulay', qty: '' },
+          { id: 'c-jhoan', person: 'Jhoan', qty: '' }
+        ]
+      },
+      {
+        id: 'item-refrigerantes',
+        category: 'bebidas',
+        name: 'Refrigerantes',
+        goal: '',
+        contributions: [
+          { id: 'c-gerardo', person: 'Gerardo', qty: '1' },
+          { id: 'c-isa', person: 'Isa', qty: '2' },
+          { id: 'c-gildean-refri', person: 'Gildean', qty: '1' }
+        ]
+      },
+      {
+        id: 'item-cha',
+        category: 'bebidas',
+        name: 'Chá',
+        goal: '',
+        contributions: []
+      },
+
+      // 4. Descartáveis e Apoio (Print 10:42 + Itens lembrados pelo Prof. Alexandre)
+      {
+        id: 'item-copos-descartaveis',
+        category: 'outros_descartaveis',
+        name: 'Copos descartáveis',
+        goal: 'Meta do Prof.: 3 pacotes (Falta 1)',
+        contributions: [
+          { id: 'c-gildean-copo', person: 'Gildean', qty: '1 pacote' },
+          { id: 'c-keliane-copo', person: 'Keliane', qty: '1 pacote' }
+        ]
+      },
+      {
+        id: 'item-pratinhos-descartaveis',
+        category: 'outros_descartaveis',
+        name: 'Pratinhos descartáveis',
+        goal: '',
+        contributions: [
+          { id: 'c-keliane-prato', person: 'Keliane', qty: '4 pacotes' }
+        ]
+      },
+      {
+        id: 'item-colheres-descartaveis',
+        category: 'outros_descartaveis',
+        name: 'Colheres descartáveis',
+        goal: 'Meta do Prof.: 3 pacotes',
+        contributions: []
+      },
+      {
+        id: 'item-guardanapos',
+        category: 'outros_descartaveis',
+        name: 'Guardanapos',
+        goal: 'Meta do Prof.: 4 pacotes',
+        contributions: []
+      }
+    ];
+
+    // =========================================================================
+    // 2. ESTADO GLOBAL & SINCRONIZAÇÃO AUTOMÁTICA (A CADA 60 SEGUNDOS + REALTIME)
+    // =========================================================================
+    const STORAGE_KEY = 'natacao_confraternizacao_2026_v6';
+    const AUTO_REFRESH_INTERVAL_MS = 60000; // 1 minuto (60.000 ms)
+
+    let itemsState = [];
+    let currentFilter = 'all';
+    let db = null;
+    let docRef = null;
+    let isCloudConnected = false;
+
+    function loadFromLocalStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            return parsed;
+          }
+        }
+      } catch (e) {
+        console.warn('Erro ao ler localStorage:', e);
+      }
+      return JSON.parse(JSON.stringify(INITIAL_ITEMS));
+    }
+
+    function saveToLocalStorage(data) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {
+        console.warn('Erro ao salvar no localStorage:', e);
+      }
+    }
+
+    function stampLastSyncTime(sourceLabel = 'Atualizado') {
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      const ss = String(now.getSeconds()).padStart(2, '0');
+      const footerEl = document.getElementById('last-sync-footer');
+      if (footerEl) {
+        footerEl.textContent = `${sourceLabel} às ${hh}:${mm}:${ss} • Atualização automática a cada 1 min`;
+      }
+    }
+
+    async function persistItems(newItems) {
+      itemsState = newItems;
+      saveToLocalStorage(itemsState);
+      renderApp();
+      stampLastSyncTime('Salvo');
+
+      if (isCloudConnected && docRef) {
+        try {
+          await setDoc(docRef, {
+            items: itemsState,
+            updatedAt: new Date().toISOString()
+          });
+          stampLastSyncTime('Sincronizado na nuvem');
+        } catch (err) {
+          console.warn('Falha ao gravar na nuvem:', err);
+        }
+      }
+    }
+
+    async function pullLatestFromDatabase() {
+      if (isCloudConnected && docRef) {
+        try {
+          const snap = await getDoc(docRef);
+          if (snap.exists() && Array.isArray(snap.data().items)) {
+            itemsState = snap.data().items;
+            saveToLocalStorage(itemsState);
+            renderApp();
+            stampLastSyncTime('Sincronizado automaticamente');
+            return;
+          }
+        } catch (err) {
+          console.warn('Erro na verificação periódica do Firestore:', err);
+        }
+      }
+
+      itemsState = loadFromLocalStorage();
+      renderApp();
+      stampLastSyncTime('Verificado');
+    }
+
+    function getResolvedFirebaseConfig() {
+      if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+        return JSON.parse(__firebase_config);
+      }
+      if (
+        FIREBASE_CONFIG &&
+        FIREBASE_CONFIG.apiKey &&
+        FIREBASE_CONFIG.apiKey !== "COLE_SUA_API_KEY_AQUI"
+      ) {
+        return FIREBASE_CONFIG;
+      }
+      return null;
+    }
+
+    async function initStorageAndAutoSync() {
+      itemsState = loadFromLocalStorage();
+      renderApp();
+      stampLastSyncTime('Carregado');
+
+      const resolvedConfig = getResolvedFirebaseConfig();
+
+      if (resolvedConfig) {
+        try {
+          const app = initializeApp(resolvedConfig);
+          const auth = getAuth(app);
+          db = getFirestore(app);
+
+          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+            await signInWithCustomToken(auth, __initial_auth_token);
+          } else {
+            await signInAnonymously(auth);
+          }
+
+          const appId = typeof __app_id !== 'undefined' ? __app_id : 'natacao-manha-2026';
+          docRef = doc(db, 'artifacts', appId, 'public', 'data', 'confraternizacao', 'lista_principal_v2');
+
+          onSnapshot(docRef, async (snapshot) => {
+            if (snapshot.exists() && Array.isArray(snapshot.data().items)) {
+              itemsState = snapshot.data().items;
+              saveToLocalStorage(itemsState);
+              renderApp();
+              stampLastSyncTime('Sincronizado');
+            } else {
+              await setDoc(docRef, {
+                items: itemsState,
+                updatedAt: new Date().toISOString()
+              });
+            }
+            isCloudConnected = true;
+            document.getElementById('sync-text').textContent = 'Sincronizado (Auto 1 min)';
+          }, () => {
+            isCloudConnected = false;
+            document.getElementById('sync-text').textContent = 'Atualização auto (1 min)';
+          });
+        } catch (e) {
+          console.warn('Iniciado em modo local:', e);
+          isCloudConnected = false;
+        }
+      }
+
+      // Garante a busca automática no banco de dados a cada 1 minuto (60.000 ms)
+      setInterval(() => {
+        pullLatestFromDatabase();
+      }, AUTO_REFRESH_INTERVAL_MS);
+
+      // Atualiza imediatamente ao retornar para a aba do navegador
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          pullLatestFromDatabase();
+        }
+      });
+    }
+
+    // =========================================================================
+    // 3. RENDERIZAÇÃO DA INTERFACE E RESUMO CONSOLIDADO
+    // =========================================================================
+    function renderApp() {
+      updateStatsAndFilters();
+      renderCategories();
+      renderConsolidatedSummary();
+    }
+
+    function updateStatsAndFilters() {
+      const totalItems = itemsState.length;
+      const filledItems = itemsState.filter(i => i.contributions && i.contributions.length > 0).length;
+      const missingItems = totalItems - filledItems;
+      const totalContributions = itemsState.reduce((acc, item) => acc + (item.contributions ? item.contributions.length : 0), 0);
+      const percent = totalItems > 0 ? Math.round((filledItems / totalItems) * 100) : 0;
+
+      document.getElementById('progress-headline').textContent = `${filledItems} de ${totalItems} itens já têm responsáveis`;
+      document.getElementById('stat-participants').textContent = totalContributions;
+      document.getElementById('stat-missing').textContent = missingItems;
+      document.getElementById('progress-bar').style.width = `${percent}%`;
+
+      document.getElementById('count-all').textContent = totalItems;
+      document.getElementById('count-missing').textContent = missingItems;
+      document.getElementById('count-filled').textContent = filledItems;
+
+      ['all', 'missing', 'filled'].forEach(f => {
+        const btn = document.getElementById(`filter-${f}`);
+        if (f === currentFilter) {
+          btn.className = 'filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-lg text-xs font-extrabold transition bg-slate-900 text-white shadow-xs cursor-pointer';
+        } else {
+          btn.className = 'filter-btn flex-1 sm:flex-initial px-3 py-2 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-950 transition cursor-pointer';
+        }
+      });
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('categories-container');
+      container.innerHTML = '';
+
+      let renderedAnyItem = false;
+
+      CATEGORIES.forEach(cat => {
+        const catItems = itemsState.filter(item => {
+          if (item.category !== cat.id) return false;
+          const hasPeople = item.contributions && item.contributions.length > 0;
+          if (currentFilter === 'missing') return !hasPeople;
+          if (currentFilter === 'filled') return hasPeople;
+          return true;
+        });
+
+        if (catItems.length === 0) return;
+        renderedAnyItem = true;
+
+        const section = document.createElement('section');
+        section.className = 'space-y-3';
+
+        section.innerHTML = `
+          <div class="flex items-center justify-between px-1">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-xl ${cat.badgeColor} flex items-center justify-center text-base">
+                ${cat.icon}
+              </span>
+              <h2 class="font-display font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
+                ${cat.title}
+              </h2>
+            </div>
+            <span class="text-xs font-bold text-slate-600 bg-slate-200/80 px-2.5 py-0.5 rounded-full">
+              ${catItems.length} ${catItems.length === 1 ? 'item' : 'itens'}
+            </span>
+          </div>
+        `;
+
+        const cardsWrapper = document.createElement('div');
+        cardsWrapper.className = 'grid grid-cols-1 gap-3';
+
+        catItems.forEach(item => {
+          cardsWrapper.appendChild(createItemCard(item));
+        });
+
+        section.appendChild(cardsWrapper);
+        container.appendChild(section);
+      });
+
+      if (!renderedAnyItem) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-300 p-8 text-center">
+            <div class="text-3xl mb-2">🎉</div>
+            <h3 class="font-display font-extrabold text-slate-900 text-base">Nenhum item neste filtro!</h3>
+            <p class="text-xs text-slate-600 mt-1">
+              ${currentFilter === 'missing' ? 'Todos os itens da lista já têm responsáveis!' : 'Ainda não há itens nesta visualização.'}
+            </p>
+            <button onclick="setFilter('all')" class="mt-4 inline-flex items-center gap-1.5 bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-xl cursor-pointer">
+              Ver todos os itens
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function createItemCard(item) {
+      const hasPeople = item.contributions && item.contributions.length > 0;
+
+      const card = document.createElement('div');
+      card.className = `bg-white rounded-2xl border-2 transition-all duration-150 p-4 shadow-xs ${
+        hasPeople ? 'border-emerald-300' : 'border-amber-300'
+      }`;
+
+      const goalBadge = item.goal
+        ? `<span class="inline-block bg-slate-100 border border-slate-300 text-slate-800 text-[11px] font-bold px-2 py-0.5 rounded-md ml-1.5">${escapeHtml(item.goal)}</span>`
+        : '';
+
+      let badgesHtml = '';
+      if (hasPeople) {
+        badgesHtml = `
+          <div class="flex flex-wrap items-center gap-1.5 mt-2.5">
+            <span class="text-[11px] font-extrabold uppercase text-emerald-800 mr-1">Confirmados (${item.contributions.length}):</span>
+            ${item.contributions.map(c => `
+              <span class="inline-flex items-center gap-1.5 bg-emerald-100 border border-emerald-400 text-emerald-950 text-xs font-bold pl-2.5 pr-1.5 py-1 rounded-full">
+                <span>👤 ${escapeHtml(c.person)}${c.qty ? ` <span class="text-emerald-800 font-semibold">(${escapeHtml(c.qty)})</span>` : ''}</span>
+                <button onclick="removeContribution('${item.id}', '${c.id}')" title="Remover ${escapeHtml(c.person)}" class="w-4 h-4 rounded-full bg-emerald-200 hover:bg-rose-600 text-emerald-900 hover:text-white inline-flex items-center justify-center text-[10px] font-extrabold transition cursor-pointer">
+                  ✕
+                </button>
+              </span>
+            `).join('')}
+          </div>
+        `;
+      } else {
+        badgesHtml = `
+          <div class="mt-2">
+            <span class="inline-flex items-center gap-1 bg-amber-100 border border-amber-300 text-amber-900 text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+              ⏳ Ainda sem responsável — seja o primeiro!
+            </span>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="w-3 h-3 rounded-full shrink-0 ${hasPeople ? 'bg-emerald-600' : 'bg-amber-500'}"></span>
+              <h3 class="font-display font-extrabold text-slate-900 text-base leading-snug">
+                ${escapeHtml(item.name)}
+              </h3>
+              ${goalBadge}
+            </div>
+            ${badgesHtml}
+          </div>
+
+          <button onclick="openContributeModal('${item.id}')" class="shrink-0 inline-flex items-center justify-center gap-1.5 ${
+            hasPeople
+              ? 'bg-slate-900 hover:bg-slate-800 text-white'
+              : 'bg-sky-600 hover:bg-sky-700 text-white'
+          } font-display font-extrabold text-xs px-3.5 py-2.5 rounded-xl shadow-xs transition cursor-pointer">
+            <span class="text-sm leading-none">+</span>
+            <span>${hasPeople ? 'Também vou levar' : 'Eu vou levar'}</span>
+          </button>
+        </div>
+      `;
+
+      return card;
+    }
+
+    function renderConsolidatedSummary() {
+      const guaranteedContainer = document.getElementById('summary-guaranteed-list');
+      const peopleContainer = document.getElementById('summary-people-list');
+      const missingContainer = document.getElementById('summary-missing-list');
+
+      const filledItems = itemsState.filter(i => i.contributions && i.contributions.length > 0);
+      const missingItems = itemsState.filter(i => !i.contributions || i.contributions.length === 0);
+
+      // 1. Itens garantidos e responsáveis
+      if (filledItems.length === 0) {
+        guaranteedContainer.innerHTML = `<p class="text-xs text-slate-600 col-span-2">Nenhum item confirmado ainda.</p>`;
+      } else {
+        guaranteedContainer.innerHTML = filledItems.map(item => {
+          const peopleStr = item.contributions
+            .map(c => c.qty ? `${escapeHtml(c.person)} (${escapeHtml(c.qty)})` : escapeHtml(c.person))
+            .join(', ');
+          return `
+            <div class="bg-slate-50 border border-slate-300 rounded-xl p-3 flex items-start justify-between gap-2">
+              <div>
+                <p class="font-bold text-slate-900 text-xs sm:text-sm">${escapeHtml(item.name)}</p>
+                <p class="text-xs font-semibold text-emerald-800 mt-0.5">👤 ${peopleStr}</p>
+              </div>
+              <span class="bg-emerald-100 border border-emerald-300 text-emerald-900 text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0">
+                ${item.contributions.length} ${item.contributions.length === 1 ? 'pessoa' : 'pessoas'}
+              </span>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. Quadro de Participantes Confirmados (agrupado por pessoa)
+      const personMap = new Map();
+      filledItems.forEach(item => {
+        item.contributions.forEach(c => {
+          const key = c.person.trim();
+          if (!personMap.has(key)) personMap.set(key, []);
+          personMap.get(key).push(c.qty ? `${item.name} (${c.qty})` : item.name);
+        });
+      });
+
+      if (personMap.size === 0) {
+        peopleContainer.innerHTML = `<p class="text-xs text-slate-600">Nenhum participante registrado ainda.</p>`;
+      } else {
+        peopleContainer.innerHTML = Array.from(personMap.entries()).map(([person, list]) => `
+          <div class="bg-sky-50 border border-sky-300 rounded-xl px-3 py-2 text-xs">
+            <span class="font-extrabold text-slate-900">🏊‍♂️ ${escapeHtml(person)}:</span>
+            <span class="font-semibold text-sky-900">${list.map(escapeHtml).join(' + ')}</span>
+          </div>
+        `).join('');
+      }
+
+      // 3. O que ainda está em aberto
+      if (missingItems.length === 0) {
+        missingContainer.innerHTML = `<span class="text-xs font-extrabold text-emerald-800">🎉 Tudo preenchido! Nenhum item em aberto.</span>`;
+      } else {
+        missingContainer.innerHTML = missingItems.map(item => `
+          <button onclick="openContributeModal('${item.id}')" class="bg-amber-50 hover:bg-amber-100 border border-amber-300 text-amber-950 text-xs font-bold px-3 py-1.5 rounded-full transition cursor-pointer">
+            + ${escapeHtml(item.name)}${item.goal ? ` (${escapeHtml(item.goal)})` : ''}
+          </button>
+        `).join('');
+      }
+    }
+
+    // =========================================================================
+    // 4. AÇÕES E MODAIS
+    // =========================================================================
+    window.setFilter = function(filter) {
+      currentFilter = filter;
+      renderApp();
+    };
+
+    window.openContributeModal = function(itemId) {
+      const item = itemsState.find(i => i.id === itemId);
+      if (!item) return;
+
+      document.getElementById('contrib-item-id').value = item.id;
+      document.getElementById('contrib-modal-title').textContent = item.name;
+
+      const goalEl = document.getElementById('contrib-modal-goal');
+      if (item.goal) {
+        goalEl.textContent = item.goal;
+        goalEl.classList.remove('hidden');
+      } else {
+        goalEl.classList.add('hidden');
+      }
+
+      const existingBox = document.getElementById('contrib-modal-existing');
+      const existingTags = document.getElementById('contrib-modal-existing-tags');
+      if (item.contributions && item.contributions.length > 0) {
+        existingBox.classList.remove('hidden');
+        existingTags.innerHTML = item.contributions.map(c => `
+          <span class="bg-emerald-100 border border-emerald-300 text-emerald-950 text-xs font-bold px-2.5 py-0.5 rounded-full">
+            ${escapeHtml(c.person)}${c.qty ? ` (${escapeHtml(c.qty)})` : ''}
+          </span>
+        `).join('');
+      } else {
+        existingBox.classList.add('hidden');
+      }
+
+      document.getElementById('contrib-person').value = '';
+      document.getElementById('contrib-qty').value = '';
+
+      const modal = document.getElementById('contribute-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('contrib-person').focus(), 40);
+    };
+
+    window.closeContributeModal = function() {
+      const modal = document.getElementById('contribute-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.handleConfirmContribution = async function(event) {
+      event.preventDefault();
+      const itemId = document.getElementById('contrib-item-id').value;
+      const person = document.getElementById('contrib-person').value.trim();
+      const qty = document.getElementById('contrib-qty').value.trim();
+
+      if (!person) return;
+
+      const updated = itemsState.map(item => {
+        if (item.id === itemId) {
+          return {
+            ...item,
+            contributions: [
+              ...(item.contributions || []),
+              { id: 'c-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), person, qty }
+            ]
+          };
+        }
+        return item;
+      });
+
+      closeContributeModal();
+      await persistItems(updated);
+      showToast(`Show, ${person}! Seu nome foi registrado na lista.`, '🏊‍♂️');
+    };
+
+    window.removeContribution = async function(itemId, contribId) {
+      let removedName = '';
+      const updated = itemsState.map(item => {
+        if (item.id === itemId) {
+          const target = (item.contributions || []).find(c => c.id === contribId);
+          if (target) removedName = target.person;
+          return {
+            ...item,
+            contributions: (item.contributions || []).filter(c => c.id !== contribId)
+          };
+        }
+        return item;
+      });
+
+      await persistItems(updated);
+      showToast(`${removedName || 'Participante'} removido deste item.`, '🗑️');
+    };
+
+    // Modal de Novo Item
+    window.openNewItemModal = function() {
+      const modal = document.getElementById('new-item-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('new-item-name').focus(), 40);
+    };
+
+    window.closeNewItemModal = function() {
+      const modal = document.getElementById('new-item-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.getElementById('new-item-name').value = '';
+      document.getElementById('new-item-goal').value = '';
+      document.getElementById('new-item-person').value = '';
+      document.getElementById('new-item-qty').value = '';
+    };
+
+    window.handleCreateNewItem = async function(event) {
+      event.preventDefault();
+      const category = document.getElementById('new-item-category').value;
+      const name = document.getElementById('new-item-name').value.trim();
+      const goal = document.getElementById('new-item-goal').value.trim();
+      const person = document.getElementById('new-item-person').value.trim();
+      const qty = document.getElementById('new-item-qty').value.trim();
+
+      if (!name) return;
+
+      const newItem = {
+        id: 'item-' + Date.now(),
+        category,
+        name,
+        goal,
+        contributions: person ? [{ id: 'c-' + Date.now(), person, qty }] : []
+      };
+
+      const updated = [...itemsState, newItem];
+      closeNewItemModal();
+      currentFilter = 'all';
+      await persistItems(updated);
+      showToast(`"${name}" adicionado à lista da turma!`, '✨');
+    };
+
+    // Formatação e Cópia para WhatsApp
+    function generateWhatsAppFormattedText() {
+      let lines = [];
+      lines.push('🏊‍♂️ *CONFRATERNIZAÇÃO NATAÇÃO MANHÃ* 🏊‍♀️');
+      lines.push('📅 *Data:* Sexta-feira, 11/12/2026 (Todas as turmas)');
+      lines.push('⏰ *Horário:* Chegada 08h30 | Início 09h00 pontualmente');
+      lines.push('📸 _Sem aula no dia — venham no estilo para a foto oficial!_');
+      lines.push('');
+
+      CATEGORIES.forEach(cat => {
+        const catItems = itemsState.filter(i => i.category === cat.id);
+        if (catItems.length === 0) return;
+
+        lines.push(`${cat.icon} *${cat.title.toUpperCase()}*`);
+        catItems.forEach(item => {
+          const goalTag = item.goal ? ` [${item.goal}]` : '';
+          if (item.contributions && item.contributions.length > 0) {
+            const peopleStr = item.contributions
+              .map(c => c.qty ? `${c.person} (${c.qty})` : c.person)
+              .join(', ');
+            lines.push(`✅ ${item.name}${goalTag}: *${peopleStr}*`);
+          } else {
+            lines.push(`⬜ ${item.name}${goalTag}: _[ Disponível ]_`);
+          }
+        });
+        lines.push('');
+      });
+
+      lines.push('🔗 _Lista organizada da turma da natação!_');
+      return lines.join('\n');
+    }
+
+    window.copyWhatsAppList = function() {
+      const formatted = generateWhatsAppFormattedText();
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = formatted;
+      tempTextarea.style.position = 'fixed';
+      tempTextarea.style.left = '-9999px';
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+
+      try {
+        document.execCommand('copy');
+        const label = document.getElementById('copy-btn-label');
+        const originalText = label.textContent;
+        label.textContent = 'Copiado! Cole no WhatsApp ✅';
+        showToast('Resumo copiado! Agora é só colar no grupo.', '📋');
+        setTimeout(() => {
+          label.textContent = originalText;
+        }, 2800);
+      } catch (err) {
+        showToast('Use "Ver Texto" para copiar manualmente.', '⚠️');
+      } finally {
+        document.body.removeChild(tempTextarea);
+      }
+    };
+
+    window.openPreviewModal = function() {
+      document.getElementById('whatsapp-preview-text').value = generateWhatsAppFormattedText();
+      const modal = document.getElementById('preview-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closePreviewModal = function() {
+      const modal = document.getElementById('preview-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.openResetConfirm = function() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeResetConfirm = function() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.resetToDefaultData = async function() {
+      const fresh = JSON.parse(JSON.stringify(INITIAL_ITEMS));
+      currentFilter = 'all';
+      closeResetConfirm();
+      await persistItems(fresh);
+      showToast('Lista restaurada com todos os itens atualizados!', '🔄');
+    };
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    let toastTimeout = null;
+    function showToast(message, icon = '✅') {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = message;
+      document.getElementById('toast-icon').textContent = icon;
+
+      toast.classList.remove('opacity-0', '-translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', '-translate-y-2');
+      }, 3000);
+    }
+
+    initStorageAndAutoSync();
+  </script>
+</body>
+</html>
